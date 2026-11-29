@@ -1,11 +1,11 @@
 {
-  "lastCheck": "2026-11-28T22:43:03+00:00",
+  "lastCheck": "2026-11-29T14:03:10+00:00",
   "error": null,
   "cinemas": [
     "Roxy Lichtspiele",
     "Camera am Holzberg"
   ],
-  "totalShows": 54,
+  "totalShows": 45,
   "movies": {
     "doomsday": {
       "label": "Avengers: Doomsday",
