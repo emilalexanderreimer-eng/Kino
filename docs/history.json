@@ -2584,5 +2584,11 @@
     "error": false,
     "totalShows": 85,
     "doomsday": true
+  },
+  {
+    "time": "2026-12-12T20:33:08+00:00",
+    "error": false,
+    "totalShows": 76,
+    "doomsday": true
   }
 ]
