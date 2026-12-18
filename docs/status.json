@@ -1,27 +1,17 @@
 {
-  "lastCheck": "2026-12-17T21:04:07+00:00",
+  "lastCheck": "2026-12-18T11:05:23+00:00",
   "error": null,
   "cinemas": [
     "Roxy Lichtspiele",
     "Camera am Holzberg"
   ],
-  "totalShows": 64,
+  "totalShows": 57,
   "movies": {
     "doomsday": {
       "label": "Avengers: Doomsday",
       "found": true,
       "firstDetected": "2026-11-19T14:15:28+00:00",
       "shows": [
-        {
-          "title": "Avengers: Doomsday",
-          "cinema": "Roxy Lichtspiele",
-          "timestamp": 1797519600
-        },
-        {
-          "title": "Avengers: Doomsday",
-          "cinema": "Roxy Lichtspiele",
-          "timestamp": 1797533100
-        },
         {
           "title": "Avengers: Doomsday",
           "cinema": "Roxy Lichtspiele",
