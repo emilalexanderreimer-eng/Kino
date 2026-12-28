@@ -1,27 +1,17 @@
 {
-  "lastCheck": "2026-12-27T21:20:18+00:00",
+  "lastCheck": "2026-12-28T14:01:22+00:00",
   "error": null,
   "cinemas": [
     "Roxy Lichtspiele",
     "Camera am Holzberg"
   ],
-  "totalShows": 56,
+  "totalShows": 79,
   "movies": {
     "doomsday": {
       "label": "Avengers: Doomsday",
       "found": true,
       "firstDetected": "2026-11-19T14:15:28+00:00",
       "shows": [
-        {
-          "title": "Avengers: Doomsday",
-          "cinema": "Roxy Lichtspiele",
-          "timestamp": 1798385400
-        },
-        {
-          "title": "Avengers: Doomsday",
-          "cinema": "Roxy Lichtspiele",
-          "timestamp": 1798398000
-        },
         {
           "title": "Avengers: Doomsday",
           "cinema": "Roxy Lichtspiele",
@@ -51,6 +41,61 @@
           "title": "Avengers: Doomsday",
           "cinema": "Roxy Lichtspiele",
           "timestamp": 1798657200
+        },
+        {
+          "title": "Avengers: Doomsday",
+          "cinema": "Roxy Lichtspiele",
+          "timestamp": 1798817400
+        },
+        {
+          "title": "Avengers: Doomsday",
+          "cinema": "Roxy Lichtspiele",
+          "timestamp": 1798830000
+        },
+        {
+          "title": "Avengers: Doomsday",
+          "cinema": "Roxy Lichtspiele",
+          "timestamp": 1798903800
+        },
+        {
+          "title": "Avengers: Doomsday",
+          "cinema": "Roxy Lichtspiele",
+          "timestamp": 1798916400
+        },
+        {
+          "title": "Avengers: Doomsday",
+          "cinema": "Roxy Lichtspiele",
+          "timestamp": 1798990200
+        },
+        {
+          "title": "Avengers: Doomsday",
+          "cinema": "Roxy Lichtspiele",
+          "timestamp": 1799002800
+        },
+        {
+          "title": "Avengers: Doomsday",
+          "cinema": "Roxy Lichtspiele",
+          "timestamp": 1799076600
+        },
+        {
+          "title": "Avengers: Doomsday",
+          "cinema": "Roxy Lichtspiele",
+          "timestamp": 1799089200
+        },
+        {
+          "title": "Avengers: Doomsday",
+          "cinema": "Roxy Lichtspiele",
+          "timestamp": 1799163000
+        },
+        {
+          "title": "Avengers: Doomsday",
+          "cinema": "Roxy Lichtspiele",
+          "timestamp": 1799249400
+        },
+        {
+          "title": "Avengers: Doomsday",
+          "cinema": "Roxy Lichtspiele",
+          "timestamp": 1799262000
         }
       ]
     }
